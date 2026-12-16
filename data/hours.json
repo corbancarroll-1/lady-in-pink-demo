@@ -1,0 +1,17 @@
+{
+  "_howto": "Edit this one file to change hours. 24h times, Central Time. Set a day to null for closed. Add dated closures under 'exceptions'.",
+  "timezone": "America/Chicago",
+  "openWord": "Grooming today",
+  "weekly": {
+    "mon": null,
+    "tue": { "open": "08:00", "close": "17:00" },
+    "wed": { "open": "08:00", "close": "17:00" },
+    "thu": { "open": "08:00", "close": "17:00" },
+    "fri": { "open": "08:00", "close": "17:00" },
+    "sat": { "open": "08:00", "close": "14:00" },
+    "sun": null
+  },
+  "exceptions": [
+    { "date": "2026-12-25", "closed": true, "label": "Christmas Day" }
+  ]
+}
