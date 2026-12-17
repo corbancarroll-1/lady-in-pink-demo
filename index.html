@@ -51,7 +51,7 @@
             <a class="btn btn-pink" href="#book">Request an appointment</a>
             <a class="btn btn-line" href="#prices">See prices</a>
           </div>
-          <p class="status reveal" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>By appointment, Tuesday to Saturday</span></p>
+          <p class="status reveal" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>By appointment, Monday to Friday</span></p>
         </div>
         <div class="arch reveal" aria-hidden="true">
           <svg viewBox="0 0 400 480" class="arch-art">
@@ -155,13 +155,13 @@
     <section class="gallery" aria-labelledby="gal-title">
       <div class="wrap">
         <h2 id="gal-title" class="reveal">Fresh from the table</h2>
-        <p class="reveal gal-sub">Before-and-after photos from the salon's Facebook page go here. <span class="tbc">to confirm</span></p>
+        <p class="reveal gal-sub">Recent clients, bows and bandanas included. More before-and-afters from the salon's Facebook page can go here.</p>
         <ul role="list" class="gal">
-          <li class="ph reveal"><span>Before</span></li>
-          <li class="ph ph-after reveal"><span>After</span></li>
-          <li class="ph reveal"><span>Before</span></li>
-          <li class="ph ph-after reveal"><span>After</span></li>
+          <li class="photo reveal"><img src="assets/img/yorkie.webp" width="1008" height="1178" alt="A freshly groomed Yorkie sitting on the grooming table wearing a pink cherry-print bow, in front of a daisy backdrop" loading="lazy"><span>Fresh trim + bow</span></li>
+          <li class="photo reveal"><img src="assets/img/sheepadoodle.webp" width="1016" height="762" alt="A black and white doodle with a short summer cut and a mint bandana, sitting on the grass on a leash" loading="lazy"><span>Summer cut + bandana</span></li>
+          <li class="ph ph-after reveal"><span>Your dog here</span></li>
         </ul>
+        <p class="credit reveal">Photos: customer uploads on the salon's Google listing.</p>
       </div>
     </section>
 
@@ -173,9 +173,9 @@
           <div class="hours-box reveal">
             <h3>Grooming hours <span class="tbc">to confirm</span></h3>
             <ul role="list" class="hours" data-hours-list>
-              <li><span>Tuesday to Friday</span><span>8 AM to 5 PM</span></li>
-              <li><span>Saturday</span><span>8 AM to 2 PM</span></li>
-              <li><span>Sunday, Monday</span><span>Closed</span></li>
+              <li><span>Monday to Thursday</span><span>8 AM to 6 PM</span></li>
+              <li><span>Friday</span><span>9 AM to 6 PM</span></li>
+              <li><span>Saturday, Sunday</span><span>Closed</span></li>
             </ul>
             <address>2326 N Austin Ave, Georgetown, TX 78626 · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=2326+N+Austin+Ave+Georgetown+TX+78626" target="_blank" rel="noopener">Directions<span class="visually-hidden"> (opens Google Maps in a new tab)</span></a></address>
           </div>
@@ -196,7 +196,7 @@
             <select id="b-service" name="service" required aria-describedby="b-service-error"><option value="">Choose</option><option>Full groom</option><option>Bath &amp; tidy</option><option>Nails only</option><option>Not sure, help me pick</option></select>
             <p id="b-service-error" class="field-error" hidden>Choose a service.</p></div>
           <fieldset class="days"><legend>Days that work <span class="opt">(optional)</span></legend>
-            <label><input type="checkbox" name="day" value="tue"> Tue</label><label><input type="checkbox" name="day" value="wed"> Wed</label><label><input type="checkbox" name="day" value="thu"> Thu</label><label><input type="checkbox" name="day" value="fri"> Fri</label><label><input type="checkbox" name="day" value="sat"> Sat</label>
+            <label><input type="checkbox" name="day" value="mon"> Mon</label><label><input type="checkbox" name="day" value="tue"> Tue</label><label><input type="checkbox" name="day" value="wed"> Wed</label><label><input type="checkbox" name="day" value="thu"> Thu</label><label><input type="checkbox" name="day" value="fri"> Fri</label>
           </fieldset>
           <div class="field"><label for="b-notes">Nerves, matting, the look you want <span class="opt">(optional)</span></label><textarea id="b-notes" name="notes" rows="3" maxlength="500"></textarea></div>
           <button class="btn btn-pink" type="submit">Send request</button>
